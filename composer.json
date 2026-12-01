@@ -1,6 +1,6 @@
 {
   "name": "sverigeid/sverigeid",
-  "description": "SverigeID client library (under development)",
+  "description": "Unofficial SverigeID client library (under development). Not affiliated with or endorsed by Polismyndigheten (the Swedish Police Authority).",
   "type": "library",
   "license": "MIT"
 }
