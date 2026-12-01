@@ -1,0 +1,6 @@
+{
+  "name": "sverigeid/sverigeid",
+  "description": "SverigeID client library (under development)",
+  "type": "library",
+  "license": "MIT"
+}
